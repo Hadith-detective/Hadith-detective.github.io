@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>HADITH DETECTIVE: Investigate. Understand. Apply.</title>
+    <title>HADITH DETECTIVE:A Game Based on Learning.</title>
     <link rel="icon" type="image/png" href="Logo.png">
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -94,6 +94,9 @@
                 </div>
                 <div>
                     <h1 class="cinzel-font font-bold text-gold-400 text-sm sm:text-base md:text-lg tracking-wider leading-none">HADITH DETECTIVE</h1>
+                    <p class="text-amber-400 font-semibold tracking-wider text-sm md:text-base uppercase mt-1">
+                        A Game Based on Learning
+                    </p>
                     <p class="text-[8px] sm:text-[10px] text-beige-300 tracking-widest uppercase mt-0.5">Investigate. Understand. Apply.</p>
                 </div>
             </div>
@@ -198,11 +201,13 @@
                         </h1>
                         <div class="h-1 bg-gold-500 w-3/4 mx-auto my-2 sm:my-3"></div>
                     </div>
+                    <p class="cinzel-font text-base sm:text-xl md:text-2xl font-bold text-navy-900/80 tracking-wide mb-2">
+                        A Game Based on Learning
                     <p class="cinzel-font text-sm sm:text-lg md:text-2xl text-gold-600 font-bold tracking-widest uppercase">
                         Investigate. Understand. Apply.
                     </p>
                     <p class="text-xs md:text-sm text-slate-600 max-w-lg mx-auto mt-3 italic px-2">
-                        Modul Pembelajaran Interaktif Pendidikan Islam Berasaskan Siasatan Kes Realistik & Aplikasi Sunnah.
+                        Permainan Interaktif Pendidikan Islam Berasaskan Siasatan Kes Realistik & Aplikasi Sunnah.
                     </p>
                 </div>
 
@@ -729,7 +734,7 @@
                         ← KEMBALI KE KEPUTUSAN
                     </button>
                     <button onclick="navigateToPage(8)" class="w-full sm:w-auto bg-gold-500 hover:bg-gold-400 text-navy-950 font-bold text-xs px-6 py-3 rounded shadow flex items-center justify-center gap-2">
-                        <span>LIHAT FINAL LEARNING SUMMARY</span>
+                        <span>LIHAT END GAME SUMMARY</span>
                         <i class="fa-solid fa-arrow-right"></i>
                     </button>
                 </div>
@@ -737,15 +742,15 @@
             </div>
         </section>
 
-        <!-- ================= PAGE 8: FINAL LEARNING SUMMARY & CASE CLOSED ================= -->
+        <!-- ================= PAGE 8: END GAME SUMMARY & CASE CLOSED ================= -->
         <section id="page-8" class="page-screen hidden py-4 sm:py-6 w-full">
             <div class="max-w-4xl mx-auto bg-beige-200 text-navy-950 p-5 sm:p-8 md:p-10 rounded-lg paper-shadow border-4 border-navy-900 relative">
 
                 <!-- Header Stamp -->
                 <div class="flex flex-col sm:flex-row sm:justify-between sm:items-start gap-3 border-b-2 border-navy-900/30 pb-4 mb-6">
                     <div>
-                        <h2 class="cinzel-font text-xl sm:text-3xl font-black text-navy-900">FINAL LEARNING SUMMARY</h2>
-                        <p class="typewriter-font text-xs text-slate-600">RUMUSAN PEMBELAJARAN AKHIR & PENCAPAIAN DETEKTIF</p>
+                        <h2 class="cinzel-font text-xl sm:text-3xl font-black text-navy-900">END GAME SUMMARY</h2>
+                        <p class="typewriter-font text-xs text-slate-600">RUMUSAN AKHIR PERMAINAN & PENCAPAIAN DETEKTIF</p>
                     </div>
                     <span class="stamp-solved font-mono font-bold text-xs sm:text-sm px-3 sm:px-4 py-1.5 text-emerald-800 border-4 border-emerald-800 transform -rotate-6 self-start sm:self-auto">
                         CASE CLOSED / SOLVED
@@ -793,7 +798,7 @@
                     </div>
                 </div>
 
-                <!-- 4-Part Final Learning Summary -->
+                <!-- 4-Part End Game Summary -->
                 <div class="space-y-4">
                     <!-- 1. Ringkasan Kes -->
                     <div class="bg-beige-100 p-4 rounded border border-beige-300 space-y-1.5">
@@ -847,7 +852,7 @@
                             <i class="fa-solid fa-paper-plane text-lg text-gold-400"></i>
                             <div class="text-left">
                                 <p class="font-bold text-xs">HANTAR REKOD SIASATAN</p>
-                                <p class="text-[10px] text-beige-300">Simpan nama, lencana & refleksi ke fail pensyarah</p>
+                                <p class="text-[10px] text-beige-300">Simpan nama, lencana & refleksi ke fail</p>
                             </div>
                         </button>
                         
@@ -856,7 +861,7 @@
                             <i class="fa-solid fa-file-pdf text-lg"></i>
                             <div class="text-left">
                                 <p class="font-bold text-xs">MUAT TURUN SIJIL / REKOD PDF</p>
-                                <p class="text-[10px] text-beige-300">Cetak rumusan pembelajaran lengkap</p>
+                                <p class="text-[10px] text-beige-300">Cetak rumusan permainan lengkap</p>
                             </div>
                         </button>
                     </div>
@@ -1456,7 +1461,7 @@
             document.getElementById('analysisIslamicValues').innerText = data.hadithAnalysis.islamicValues;
             document.getElementById('analysisApplication').innerText = data.hadithAnalysis.realLife;
 
-            // Page 8 (Final Learning Summary)
+            // Page 8 (End game Summary)
             document.getElementById('summaryCaseName').innerText = data.title;
             document.getElementById('summaryCaseOverview').innerText = data.scenario;
             document.getElementById('summaryHadithArabic').innerText = data.hadithAnalysis.arabic;
@@ -1597,7 +1602,7 @@
             selectCase(newId);
         }
 
-        // Generate Print PDF Report (Muka Surat 1: Sijil Penghargaan Rasmi | Muka Surat 2: Rumusan Pembelajaran)
+        // Generate Print PDF Report (Muka Surat 1: Sijil Penghargaan Rasmi | Muka Surat 2: Rumusan Permainan)
         function generatePDFReport() {
             const studentName = document.getElementById('studentNames').value || "Pelajar Hadith Detective";
             const inst = document.getElementById('institutionCode').value || "Universiti Sains Islam Malaysia (USIM)";
@@ -1679,7 +1684,7 @@
                                     <img class="logo-usim" src="${baseUrl}logo-usim.png" alt="Logo USIM" onerror="this.style.visibility='hidden'">
                                     <img class="logo-hd" src="${baseUrl}logo-hd.png" alt="Logo Hadith Detective" onerror="this.style.visibility='hidden'">
                                 </div>
-                                <div class="cert-subtitle">Program Pembelajaran Interaktif Fiqh & Hadith</div>
+                                <div class="cert-subtitle">Program Permainan Interaktif Fiqh & Hadith</div>
                                 <h1 class="cert-title">SIJIL PENGHARGAAN</h1>
                             </div>
                             <div class="cert-body">
@@ -1687,7 +1692,7 @@
                                 <div class="student-name">${studentName}</div>
                                 <div class="institution-name">${inst}</div>
                                 <p class="cert-text">
-                                    kerana telah berjaya menyempurnakan sesi penyiasatan, analisis kefahaman, serta aplikasi hukum melalui modul pembelajaran interaktif <strong>HADITH DETECTIVE</strong> bagi tajuk:
+                                    kerana telah berjaya menyempurnakan sesi penyiasatan, analisis kefahaman, serta aplikasi hukum melalui permainan interaktif <strong>HADITH DETECTIVE</strong> bagi tajuk:
                                 </p>
                                 <div class="case-highlight">
                                     <strong style="font-size: 16px; color: #0a192f;">${data.title}</strong><br>
@@ -1711,7 +1716,7 @@
                         </div>
                     </div>
                     <div class="report-page">
-                        <h2>LAMPIRAN RUMUSAN PEMBELAJARAN</h2>
+                        <h2>LAMPIRAN RUMUSAN PERMAINAN</h2>
                         <p><strong>NAMA PELAJAR / KUMPULAN:</strong> ${studentName}</p>
                         <p><strong>INSTITUSI / KURSUS:</strong> ${inst}</p>
                         <p><strong>LENCANA TERTINGGI:</strong> ${highestBadge} | <strong>STATUS:</strong> <span class="stamp">CASE CLOSED</span></p>
